@@ -10,7 +10,7 @@
 | **Tools** | IBM QRadar (Log Activity, Offenses, Admin), AQL |
 | **Data sources** | Windows Security, Sysmon, PowerShell, Suricata, Zeek (conn, http) |
 | **Questions** | 24 |
-| **Full walkthrough with screenshots** | [`Qradar101-Walkthrough.pdf`](Qradar101-Walkthrough.pdf) |
+| **Full walkthrough with screenshots** | [`walkthrough_Qradar.pdf`](walkthrough_Qradar.pdf) |
 
 ---
 
